@@ -1,0 +1,14 @@
+# Kredensial (jangan diunggah)
+secrets.h
+**/secrets.h
+flows_cred.json
+passwd
+server/mosquitto/data/
+
+# Berkas build dan sistem
+build/
+*.bin
+*.elf
+.DS_Store
+Thumbs.db
+.vscode/
